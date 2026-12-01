@@ -16,6 +16,10 @@ This portfolio template includes:
 
 The project is structured as a reusable frontend template, making it easy to personalize with your own content, colors, images, and links.
 
+## Live Demo
+
+[View the live portfolio](https://aesthetic-marigold-bdc44a.netlify.app/) <!-- Replace with your Netlify deployment URL -->
+
 ## Preview
 
 ### Hero section
