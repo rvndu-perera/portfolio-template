@@ -160,13 +160,26 @@ To turn this template into a personal portfolio, consider the following:
 
 ## Deployment
 
-A common setup for deployment is:
+This project is configured for deployment to Netlify. The root-level `netlify.toml` configures Netlify to:
 
-- Vercel for quick frontend hosting
-- Netlify for static site deployment
-- GitHub Pages for simple repository-based hosting
+- Use `frontend/` as the application directory
+- Run `npm run build`
+- Publish the generated `frontend/dist/` directory
+- Use Node.js 22 for the build environment
+- Serve the app's entry page for unmatched routes, as needed by a React single-page app
 
-Once built, the generated static files can be deployed without a backend.
+To deploy:
+
+1. Push the project to a Git provider supported by Netlify.
+2. In Netlify, choose **Add new site** → **Import an existing project** and connect the repository.
+3. Select the repository and production branch. Netlify will read the build settings from `netlify.toml`.
+4. Choose **Deploy site**. Subsequent pushes to the production branch will trigger new deployments.
+
+You can verify the production output locally from the frontend directory with:
+
+```bash
+npm run build
+```
 
 ## License
 

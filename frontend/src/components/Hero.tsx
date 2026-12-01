@@ -18,7 +18,7 @@ const Hero = () => {
             I design and build clean, user-focused digital products —
             from interfaces to fully functional websites.
           </p>
-          <a href="#work" className="inline-flex items-center gap-2 bg-dark text-cream font-semibold px-6 py-3 rounded-full hover:bg-white transition-colors">
+          <a href="#work" className="inline-flex items-center gap-2 bg-dark text-cream font-semibold px-6 py-3 rounded-full transition-colors hover:bg-cream hover:text-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark">
             View My Work <FiArrowUpRight />
           </a>
         </div>

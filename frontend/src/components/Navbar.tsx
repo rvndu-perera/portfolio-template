@@ -23,7 +23,11 @@ const Navbar = () => {
         <ul className="hidden md:flex items-center gap-8 text-sm font-medium text-dark">
           {navItems.map((item) => (
             <li key={item.label}>
-              <motion.a href={item.href} className="hover:text-lime transition-colors" {...hoverAnimation}>
+              <motion.a
+                href={item.href}
+                className="rounded-full px-3 py-2 transition-colors hover:bg-lime hover:text-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark"
+                {...hoverAnimation}
+              >
                 {item.label}
               </motion.a>
             </li>
@@ -55,7 +59,7 @@ const Navbar = () => {
               <motion.a
                 href={item.href}
                 onClick={() => setIsOpen(false)}
-                className="block py-1 hover:text-lime transition-colors"
+                className="block rounded-full px-3 py-1 transition-colors hover:bg-lime hover:text-dark focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark"
                 {...hoverAnimation}
               >
                 {item.label}
